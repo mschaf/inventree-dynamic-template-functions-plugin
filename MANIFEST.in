@@ -1,0 +1,4 @@
+include README.md
+include LICENSE
+recursive-include inventree_dynamic_template_functions/templatetags *
+
